@@ -11,7 +11,7 @@ Su Colab o in locale, con pandas:
 ```python
 import pandas as pd
 
-URL = "https://github.com/mid079/machine-learning-teoria-pratica/raw/main/dati/"
+URL = "https://raw.githubusercontent.com/mid079/machine-learning-teoria-pratica/main/dati/"
 scontrini = pd.read_parquet(URL + "scontrini.parquet")
 ```
 
