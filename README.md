@@ -1,2 +1,23 @@
 # machine-learning-teoria-pratica
-Repository con codice ed esercizi del libro Machine Learning. Teoria, matematica e pratica degli algoritmi
+
+Repository con codice ed esercizi del libro *Machine Learning. Teoria, matematica e pratica degli algoritmi* (con Python e scikit-learn).
+
+## Struttura
+
+| Cartella | Contenuto |
+| --- | --- |
+| [`dati/`](dati/LEGGIMI.md) | I dati di Ordito, la catena di abbigliamento inventata che fa da filo conduttore al libro |
+| [`script/`](script/) | Lo script che genera i dati (`genera_dati_ordito.py`) |
+
+## Rigenerare i dati
+
+```bash
+pip install numpy pandas pyarrow
+python script/genera_dati_ordito.py
+```
+
+Lo script impiega circa 20 secondi e usa un seme fisso: i dati ottenuti sono identici a quelli del libro.
+
+## Licenza
+
+Codice e dati sono rilasciati con licenza [MIT](LICENSE).
