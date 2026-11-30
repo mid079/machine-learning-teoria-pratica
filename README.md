@@ -72,4 +72,4 @@ Lo script impiega circa 20 secondi e usa un seme fisso: i dati ottenuti sono ide
 
 ## Licenza
 
-Codice e dati sono rilasciati con licenza [MIT](LICENSE).
+Codice, dati e figure sono rilasciati con licenza [MIT](LICENSE).
