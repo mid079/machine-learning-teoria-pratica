@@ -9,6 +9,7 @@ Repository con codice ed esercizi del libro *Machine Learning. Teoria, matematic
 | [`dati/`](dati/LEGGIMI.md) | I dati di Ordito, la catena di abbigliamento inventata che fa da filo conduttore al libro |
 | [`script/`](script/) | Lo script che genera i dati (`genera_dati_ordito.py`) |
 | [`soluzioni/`](soluzioni/) | I notebook con le soluzioni degli esercizi, uno per capitolo dal 2 in poi; si aprono in Google Colab |
+| [`ordito.py`](ordito.py) | Le funzioni comuni a più capitoli, come `carica` e `tabella_clienti`: si scarica nel notebook con `wget` e si importa |
 
 ## Rigenerare i dati
 
