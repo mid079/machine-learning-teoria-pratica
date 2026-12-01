@@ -12,6 +12,7 @@ Il libro segue un'azienda inventata, **Ordito**, una catena italiana di abbiglia
 | [`ordito.py`](ordito.py) | Le funzioni comuni a più capitoli, come `carica` e `tabella_clienti`: si scarica nel notebook con `wget` e si importa |
 | [`soluzioni/`](soluzioni/) | Un notebook per capitolo con le soluzioni degli esercizi, dal capitolo 2 in poi e per le due Officine |
 | [`officina_b/`](officina_b/LEGGIMI.md) | Gli script della messa in produzione dell'Officina B: `previsioni.py`, `allena.py`, `prevedi.py` |
+| [`laboratori/qr/`](laboratori/qr/) | I QR code dei laboratori interattivi |
 | [`figure/`](figure/) | Tutte le figure del libro, una cartella per capitolo: i grafici prodotti dal codice e le illustrazioni |
 | [`script/`](script/) | Lo script che genera i dati (`genera_dati_ordito.py`) |
 
@@ -56,6 +57,33 @@ Per lavorare in locale servono Python 3.10 o successivo, Jupyter e queste librer
 pip install numpy pandas pyarrow matplotlib scikit-learn
 pip install shap imbalanced-learn   # usate solo nei capitoli 10 e 5
 ```
+
+## I laboratori
+
+Ogni capitolo ha un laboratorio interattivo, da usare nel browser, nella serie «Dentro Ordito» del sito dell'autore: [micheledinuzzo.it/ml](https://micheledinuzzo.it/ml). Nel libro, alla fine di ogni capitolo, un riquadro con un QR code porta al laboratorio corrispondente. Ogni laboratorio ha un articolo con tre esperimenti e lo stesso esperimento in Python.
+
+| | Capitolo | Laboratorio | Indirizzo | QR |
+| --- | --- | --- | --- | --- |
+| 1 | Che cos'è il machine learning | La retta dei cinque negozi | [micheledinuzzo.it/ml/01](https://micheledinuzzo.it/ml/01) | [ml-01.png](laboratori/qr/ml-01.png) |
+| 2 | Gli strumenti | Un negozio simulato | [micheledinuzzo.it/ml/02](https://micheledinuzzo.it/ml/02) | [ml-02.png](laboratori/qr/ml-02.png) |
+| 3 | Un progetto dall'inizio alla fine | Dove si nasconde la fuga | [micheledinuzzo.it/ml/03](https://micheledinuzzo.it/ml/03) | [ml-03.png](laboratori/qr/ml-03.png) |
+| 4 | La regressione lineare | La valle dei cinque negozi | [micheledinuzzo.it/ml/04](https://micheledinuzzo.it/ml/04) | [ml-04.png](laboratori/qr/ml-04.png) |
+| 5 | La regressione logistica | La soglia | [micheledinuzzo.it/ml/05](https://micheledinuzzo.it/ml/05) | [ml-05.png](laboratori/qr/ml-05.png) |
+| 6 | I vicini e le parole: KNN e Naive Bayes | Perché l'ha reso? | [micheledinuzzo.it/ml/06](https://micheledinuzzo.it/ml/06) | [ml-06.png](laboratori/qr/ml-06.png) |
+| 7 | Gli alberi di decisione | Costruisci un albero | [micheledinuzzo.it/ml/07](https://micheledinuzzo.it/ml/07) | [ml-07.png](laboratori/qr/ml-07.png) |
+| 8 | I metodi ensemble | Boosting passo per passo | [micheledinuzzo.it/ml/08](https://micheledinuzzo.it/ml/08) | [ml-08.png](laboratori/qr/ml-08.png) |
+| 9 | Le Support Vector Machine | Il margine | [micheledinuzzo.it/ml/09](https://micheledinuzzo.it/ml/09) | [ml-09.png](laboratori/qr/ml-09.png) |
+| A | Officina A — Fuori da Ordito | Il prezzo è il luogo | [micheledinuzzo.it/ml/a](https://micheledinuzzo.it/ml/a) | [ml-a.png](laboratori/qr/ml-a.png) |
+| 10 | Capire i modelli | Shapley a mano | [micheledinuzzo.it/ml/10](https://micheledinuzzo.it/ml/10) | [ml-10.png](laboratori/qr/ml-10.png) |
+| 11 | La riduzione della dimensionalità | Ruota la nuvola | [micheledinuzzo.it/ml/11](https://micheledinuzzo.it/ml/11) | [ml-11.png](laboratori/qr/ml-11.png) |
+| 12 | Il clustering | Gruppi e zone dense | [micheledinuzzo.it/ml/12](https://micheledinuzzo.it/ml/12) | [ml-12.png](laboratori/qr/ml-12.png) |
+| 13 | Le anomalie | Isolare un punto | [micheledinuzzo.it/ml/13](https://micheledinuzzo.it/ml/13) | [ml-13.png](laboratori/qr/ml-13.png) |
+| 14 | Le serie temporali | Previsioni ingenue | [micheledinuzzo.it/ml/14](https://micheledinuzzo.it/ml/14) | [ml-14.png](laboratori/qr/ml-14.png) |
+| B | Officina B — Dal notebook al negozio | Un anno in produzione | [micheledinuzzo.it/ml/b](https://micheledinuzzo.it/ml/b) | [ml-b.png](laboratori/qr/ml-b.png) |
+| 15 | L'apprendimento semi-supervisionato | La macchia d'inchiostro | [micheledinuzzo.it/ml/15](https://micheledinuzzo.it/ml/15) | [ml-15.png](laboratori/qr/ml-15.png) |
+| 16 | Le reti neurali | Retropropagazione | [micheledinuzzo.it/ml/16](https://micheledinuzzo.it/ml/16) | [ml-16.png](laboratori/qr/ml-16.png) |
+
+La cartella [`laboratori/qr/`](laboratori/qr/) contiene i QR code ad alta risoluzione, per l'impaginazione.
 
 ## Le figure
 
