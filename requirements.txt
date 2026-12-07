@@ -1,11 +1,11 @@
 # Le librerie usate nei notebook del libro (capitoli e soluzioni).
-# Versioni con cui i notebook sono stati verificati: Python 3.12,
+# Versioni con cui i notebook sono stati verificati: Python 3.13,
 # numpy 2.1, pandas 2.2, scikit-learn 1.9, matplotlib 3.11, shap 0.54.
 numpy>=2.0
 pandas>=2.2
 pyarrow>=15
 scipy>=1.13
-scikit-learn>=1.6
+scikit-learn>=1.8
 joblib>=1.4
 matplotlib>=3.9
 shap>=0.46

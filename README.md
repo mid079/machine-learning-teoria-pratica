@@ -63,6 +63,8 @@ pip install -r requirements.txt
 
 `shap` serve solo nel capitolo 10, `imbalanced-learn` solo nel capitolo 5.
 
+Il codice è verificato con scikit-learn 1.9 e richiede almeno la versione 1.8: con le versioni precedenti alcune istruzioni si comportano in modo diverso. Su Colab la versione si controlla con `import sklearn; print(sklearn.__version__)` e, se serve, si aggiorna con `!pip install -U scikit-learn`, riavviando poi la sessione.
+
 ## I laboratori
 
 Ogni capitolo ha un laboratorio interattivo, da usare nel browser, nella serie «Dentro Ordito» del sito dell'autore: [micheledinuzzo.it/ml](https://micheledinuzzo.it/ml). Nel libro, alla fine di ogni capitolo, un riquadro con un QR code porta al laboratorio corrispondente. Ogni laboratorio ha un articolo con tre esperimenti e lo stesso esperimento in Python.
